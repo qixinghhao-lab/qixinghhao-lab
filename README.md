@@ -1,4 +1,4 @@
-这里放着几个和读书、写东西有关的小工具，界面都是中文。
+这里放着几个中文小工具，多半和读书、写东西有关。
 
 <p>
   <a href="https://github.com/qixinghhao-lab/visual-novel-map"><img src="images/novel-map.png" width="32%" alt="可视化 AI 小说写作工具：情绪曲线和章节节点"></a>
